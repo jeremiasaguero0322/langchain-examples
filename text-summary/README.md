@@ -1,4 +1,5 @@
 # langchain-text-summary
+
 A sample Streamlit web application for summarizing text using LangChain and OpenAI.
 
 [LangChain](https://langchain.readthedocs.io/en/latest) is an open-source framework created to aid the development of applications leveraging the power of large language models (LLMs). It can be used for chatbots, text summarisation, data generation, code understanding, question answering, evaluation, and more.
@@ -11,4 +12,4 @@ For a detailed guide, see [this](https://alphasec.io/summarize-text-with-langcha
 
 To open the Python notebook in Google Colab, click the button below.
 
-[![Open In Colab](./../images/colab.svg)](https://colab.research.google.com/github/alphasecio/langchain-examples/blob/main/text-summary/langchain_text_summarizer.ipynb)
+[![Open In Colab](./../images/colab.svg)](https://colab.research.google.com/github/jeremiasaguero0322/langchain-examples/blob/main/text-summary/langchain_text_summarizer.ipynb)
